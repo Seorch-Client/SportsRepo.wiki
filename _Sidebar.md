@@ -1,4 +1,4 @@
-Sports Trophies
+[Sports Trophies](https://github.com/Seorch-Client/SportsRepo/wiki/Sports-Trophy-Co)
 
 Golf Trophies
 
